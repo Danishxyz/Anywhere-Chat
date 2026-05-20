@@ -1,6 +1,5 @@
-<h1 align="center">✨ Full-Stack Chat App with Auth & Emails ✨</h1>
+<h1 align="center"> Full-Stack Chat App with Auth & Emails </h1>
 
-![Demo App](/frontend/public/screenshot-for-readme.png)
 
 Highlights:
 
@@ -16,7 +15,7 @@ Highlights:
 - 🎨 Beautiful UI with React, Tailwind CSS & DaisyUI
 - 🧠 Zustand for State Management
 - 🧑‍💻 Git & GitHub Workflow (branches, PRs, merges)
-- 🚀 Easy Deployment (free-tier friendly with Sevalla)
+
 
 ---
 
